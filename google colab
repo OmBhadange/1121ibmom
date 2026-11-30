@@ -1,0 +1,23 @@
+How to use your sir's dataset
+Suppose sir gives you customer_data.csv.
+
+Step 1: Upload the CSV file
+
+In Google Colab:
+1. Open the Files section on the left.
+2. Click Upload.
+3. Select customer_data.csv.
+Step 2: Load the dataset
+import pandas as pd 
+df = pd.read_csv('/content/customer_data.csv')
+print(df.head())
+print(df.info())
+print(df.describe())
+
+
+
+Step 3: Use it in your practical
+
+For example, in Set 2:
+X = df.drop('Membership_Type', axis=1)
+y = df['Membership_Type']
