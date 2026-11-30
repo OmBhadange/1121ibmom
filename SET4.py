@@ -48,7 +48,8 @@ Remember: Accuracy alone can be misleading when one class is much more common th
  PRACTICAL QUESTION 1 – CLASSIFICATION MODEL DEVELOPMENT
 6. Create student dataset
 The question specifies study hours, attendance and internal assessment marks. This program generates practice data with those columns and a Pass/Fail target. The data is synthetic for learning and demonstrating the workflow.
-import numpy as np
+
+ import numpy as np
 import pandas as pd
 from pathlib import Path
  
@@ -92,6 +93,8 @@ Despite its name, Logistic Regression is used for classification. It estimates t
 B. Decision Tree Classifier
 A Decision Tree makes decisions using feature-based questions, such as whether attendance is greater than a chosen value. It follows branches until it reaches a predicted class.
 8. Practical 1 – complete code
+
+
 import pandas as pd
 import matplotlib.pyplot as plt
  
@@ -198,6 +201,8 @@ for name, model in models.items():
 comparison = pd.DataFrame(results)
 print("\nMODEL COMPARISON:")
 print(comparison.round(3).to_string(index=False))
+
+
 9. Explain Practical 1 code
 X and y – X contains Study_Hours, Attendance and Internal_Marks. y contains Pass/Fail.
 stratify=y – Keeps approximately the same Pass/Fail class proportion in training and test data.
@@ -248,6 +253,8 @@ KNN predicts a new record by finding its K nearest training records and taking a
 C. Decision threshold
 A classifier may produce a probability. The decision threshold converts that probability into a class. Lowering the threshold for the positive class usually increases recall but may reduce precision. Raising it usually increases precision but may reduce recall.
 16. Practical 2 – complete code
+
+
 import pandas as pd
 import matplotlib.pyplot as plt
  
@@ -360,6 +367,8 @@ for threshold in [0.30, 0.50, 0.70]:
     print("\nThreshold:", threshold)
     print("Precision:", precision)
     print("Recall:", recall)
+
+   
 17. Important note about target classes
 In this built-in dataset, target value 0 means malignant and target value 1 means benign. The code uses class 1 as the positive class for ROC and threshold demonstration. In a medical screening scenario, you may instead want malignant (class 0) to be the positive class, because missing a malignant case is especially serious. If you change the positive class, reverse the probability column and adjust labels consistently.
 Threshold tip: The threshold loop uses probability for class 1 (benign). A lower threshold predicts more records as benign; a higher threshold predicts fewer records as benign. The precision/recall trade-off depends on the dataset and model.
