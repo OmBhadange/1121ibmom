@@ -124,6 +124,7 @@ df.to_csv("outputs/cleaned_retail_data.csv", index=False)
  
 print("\nCleaned dataset saved successfully!")
 print("File: outputs/cleaned_retail_data.csv")
+
 Step 4 – Run the program
 Make sure the VS Code terminal is open at the PBL_Practical_Exam main folder. Run:
 python Set_1/Q1_Data_Cleaning.py
@@ -294,6 +295,7 @@ print("5. Correlation between age and purchase amount:")
 print(df["Age"].corr(df["Purchase Amount (USD)"]))
  
 print("\nEDA COMPLETED SUCCESSFULLY!")
+                
 Step 4 – Run the program
 Important: Practical 1 must be completed first because this program reads the cleaned CSV file.
 python Set_1/Q1_Data_Cleaning.py
