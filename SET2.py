@@ -194,6 +194,8 @@ selected_df.to_csv(
 )
  
 print("\nFeature engineering completed!")
+
+
 7. Explain the practical 1 code line by line
 pd.read_csv() – Loads the customer CSV file into a DataFrame.
 pd.cut() – Converts numerical age values into meaningful age groups.
@@ -240,6 +242,7 @@ D. Class imbalance
 Class imbalance means one target class has many more rows than another. This guide uses random oversampling on the training set only. It duplicates minority-class training rows until class counts match. Validation and test sets are not oversampled.
 12. Practical 2 – complete code
 Create practical_2_data_splitting.py. This example predicts Membership_Type (Bronze, Silver, or Gold).
+
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.compose import ColumnTransformer
@@ -360,6 +363,8 @@ print(classification_report(y_test, test_predictions))
 import joblib
 joblib.dump(model, "outputs/set2_membership_pipeline.pkl")
 print("\nSaved complete preprocessing + model pipeline.")
+
+
 13. Run Practical 2
 python Set_2/practical_2_data_splitting.py
 The output displays the size of each split, the class counts before and after oversampling, validation metrics, and final test metrics. It also saves the complete fitted pipeline.
