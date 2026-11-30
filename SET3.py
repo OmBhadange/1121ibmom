@@ -48,6 +48,7 @@ Remember: For MAE, MSE and RMSE, lower is better. For R², higher is generally b
 6. What are we going to do?
 We will load the built-in Diabetes dataset. We will use the BMI feature alone for Simple Linear Regression, then use all numerical features for Multiple Linear Regression. Both models will be tested on the same test rows so the comparison is fair.
 7. Complete Practical 1 code
+ 
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
@@ -166,6 +167,8 @@ plt.ylabel("Predicted target")
 plt.title("Multiple Linear Regression: Actual vs Predicted")
 plt.tight_layout()
 plt.show()
+
+
 8. Explain the code in simple words
 load_diabetes(as_frame=True) – Loads a ready-to-use regression dataset as a Pandas DataFrame.
 df.head() and df.info() – Show sample rows, column names, data types and non-null counts.
@@ -223,6 +226,8 @@ D. Overfitting and underfitting
 E. Cross-validation
 In 5-fold cross-validation, training data is divided into five parts. The model trains on four parts and validates on the remaining part. This repeats five times, and the scores are averaged. It gives a more stable comparison than one split alone.
 15. Complete Practical 2 code
+
+
 import pandas as pd
 import numpy as np
  
@@ -312,6 +317,8 @@ best_model_name = results_df.loc[
 ]
 print("\nBest model based on cross-validation RMSE:",
       best_model_name)
+
+
 16. Explain Practical 2 code
 DecisionTreeRegressor(max_depth=4) – Creates a regression tree with a limited depth to control complexity.
 Ridge(alpha=1.0) – Applies L2 regularization; alpha controls penalty strength.
