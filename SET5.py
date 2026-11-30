@@ -41,6 +41,7 @@ Monitoring: Checking the model after deployment to make sure input data and pred
  PRACTICAL QUESTION 1 – CLUSTERING AND DIMENSIONALITY REDUCTION
 5. Create the customer dataset
 The question asks to segment customers using annual income and spending score. This program creates 300 sample customers with those two fields.
+
 import numpy as np
 import pandas as pd
 from pathlib import Path
@@ -86,6 +87,8 @@ This creates outputs/customer_segments.csv. In Colab, the file is created in the
 6. Why do we scale numerical features?
 K-Means uses distances to decide which points are close to each other. If one feature has a much larger numerical range, it can dominate the distance calculation. StandardScaler puts both numerical features on a comparable scale.
 7. Practical 1 – complete code
+
+
 import pandas as pd
 import matplotlib.pyplot as plt
  
@@ -217,6 +220,8 @@ print(
 # 9. Save customer cluster labels
 df.to_csv("outputs/customer_clusters.csv", index=False)
 print("\nSaved outputs/customer_clusters.csv")
+
+
 8. Explain the Practical 1 code
 StandardScaler() – Creates a scaler that standardizes the two customer features.
 fit_transform() – Learns the feature scaling values and transforms the data.
@@ -262,7 +267,10 @@ We will train a Logistic Regression classifier using the built-in Breast Cancer 
 •	Save: store the fitted pipeline in a file.
 •	Load: read the saved pipeline back into Python.
 •	Predict: send new input values to the loaded pipeline and receive a class prediction.
+ 
 14. Practical 2 – complete code
+
+
 import pandas as pd
 import joblib
 from pathlib import Path
@@ -349,6 +357,8 @@ for sample_number in range(3):
     print(f"\nSample {sample_number + 1}")
     print("Prediction:", result["prediction"])
     print("Confidence:", result["confidence"])
+
+
 15. Explain Practical 2 code
 Pipeline() – Combines preprocessing and the model so the same steps are applied during training and prediction.
 StandardScaler() – Learns scaling parameters from training data and scales later inputs consistently.
@@ -370,6 +380,8 @@ Important: The dataset is for educational classification practice, not for makin
 The question allows either a simple prediction interface or a REST API. The function above satisfies the simple-interface option. If you want to demonstrate an API, install FastAPI and Uvicorn:
 python -m pip install fastapi uvicorn
 Create api.py in the Set_5 folder. This example expects the saved model file to be in the outputs folder and uses the dataset feature names.
+
+ 
 from fastapi import FastAPI
 from pydantic import BaseModel
 import pandas as pd
